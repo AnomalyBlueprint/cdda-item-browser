@@ -8,6 +8,30 @@
     "script_version": 1
   },
   {
+    "id": "cdda-experimental-2026-12-05-2327",
+    "name": "Cataclysm-DDA experimental build 2026-12-05-2327",
+    "path": "versions/cdda-experimental-2026-12-05-2327/",
+    "build_time": "2026-12-05 23:28 UTC",
+    "updated_at": "2026-12-06 06:59 UTC",
+    "script_version": 1
+  },
+  {
+    "id": "cdda-experimental-2026-12-05-1304",
+    "name": "Cataclysm-DDA experimental build 2026-12-05-1304",
+    "path": "versions/cdda-experimental-2026-12-05-1304/",
+    "build_time": "2026-12-05 13:04 UTC",
+    "updated_at": "2026-12-06 06:59 UTC",
+    "script_version": 1
+  },
+  {
+    "id": "cdda-experimental-2026-12-05-1209",
+    "name": "Cataclysm-DDA experimental build 2026-12-05-1209",
+    "path": "versions/cdda-experimental-2026-12-05-1209/",
+    "build_time": "2026-12-05 12:09 UTC",
+    "updated_at": "2026-12-06 06:59 UTC",
+    "script_version": 1
+  },
+  {
     "id": "cdda-experimental-2026-12-04-1725",
     "name": "Cataclysm-DDA experimental build 2026-12-04-1725",
     "path": "versions/cdda-experimental-2026-12-04-1725/",
@@ -21,30 +45,6 @@
     "path": "versions/cdda-experimental-2026-12-04-1621/",
     "build_time": "2026-12-04 16:21 UTC",
     "updated_at": "2026-12-05 07:08 UTC",
-    "script_version": 1
-  },
-  {
-    "id": "cdda-experimental-2026-12-04-0934",
-    "name": "Cataclysm-DDA experimental build 2026-12-04-0934",
-    "path": "versions/cdda-experimental-2026-12-04-0934/",
-    "build_time": "2026-12-04 09:35 UTC",
-    "updated_at": "2026-12-05 07:08 UTC",
-    "script_version": 1
-  },
-  {
-    "id": "cdda-experimental-2026-12-04-0819",
-    "name": "Cataclysm-DDA experimental build 2026-12-04-0819",
-    "path": "versions/cdda-experimental-2026-12-04-0819/",
-    "build_time": "2026-12-04 08:19 UTC",
-    "updated_at": "2026-12-05 07:08 UTC",
-    "script_version": 1
-  },
-  {
-    "id": "cdda-experimental-2026-12-04-0602",
-    "name": "Cataclysm-DDA experimental build 2026-12-04-0602",
-    "path": "versions/cdda-experimental-2026-12-04-0602/",
-    "build_time": "2026-12-04 06:02 UTC",
-    "updated_at": "2026-12-05 07:09 UTC",
     "script_version": 1
   }
 ]
