@@ -8,6 +8,30 @@
     "script_version": 1
   },
   {
+    "id": "cdda-experimental-2026-12-24-2321",
+    "name": "Cataclysm-DDA experimental build 2026-12-24-2321",
+    "path": "versions/cdda-experimental-2026-12-24-2321/",
+    "build_time": "2026-12-24 23:21 UTC",
+    "updated_at": "2026-12-25 05:33 UTC",
+    "script_version": 1
+  },
+  {
+    "id": "cdda-experimental-2026-12-24-1838",
+    "name": "Cataclysm-DDA experimental build 2026-12-24-1838",
+    "path": "versions/cdda-experimental-2026-12-24-1838/",
+    "build_time": "2026-12-24 18:38 UTC",
+    "updated_at": "2026-12-25 05:33 UTC",
+    "script_version": 1
+  },
+  {
+    "id": "cdda-experimental-2026-12-24-0512",
+    "name": "Cataclysm-DDA experimental build 2026-12-24-0512",
+    "path": "versions/cdda-experimental-2026-12-24-0512/",
+    "build_time": "2026-12-24 05:13 UTC",
+    "updated_at": "2026-12-25 05:33 UTC",
+    "script_version": 1
+  },
+  {
     "id": "cdda-experimental-2026-12-24-0411",
     "name": "Cataclysm-DDA experimental build 2026-12-24-0411",
     "path": "versions/cdda-experimental-2026-12-24-0411/",
@@ -20,30 +44,6 @@
     "name": "Cataclysm-DDA experimental build 2026-12-23-1701",
     "path": "versions/cdda-experimental-2026-12-23-1701/",
     "build_time": "2026-12-23 17:01 UTC",
-    "updated_at": "2026-12-24 05:44 UTC",
-    "script_version": 1
-  },
-  {
-    "id": "cdda-experimental-2026-12-23-1557",
-    "name": "Cataclysm-DDA experimental build 2026-12-23-1557",
-    "path": "versions/cdda-experimental-2026-12-23-1557/",
-    "build_time": "2026-12-23 15:57 UTC",
-    "updated_at": "2026-12-24 05:44 UTC",
-    "script_version": 1
-  },
-  {
-    "id": "cdda-experimental-2026-12-23-1037",
-    "name": "Cataclysm-DDA experimental build 2026-12-23-1037",
-    "path": "versions/cdda-experimental-2026-12-23-1037/",
-    "build_time": "2026-12-23 10:38 UTC",
-    "updated_at": "2026-12-24 05:44 UTC",
-    "script_version": 1
-  },
-  {
-    "id": "cdda-experimental-2026-12-23-0906",
-    "name": "Cataclysm-DDA experimental build 2026-12-23-0906",
-    "path": "versions/cdda-experimental-2026-12-23-0906/",
-    "build_time": "2026-12-23 09:06 UTC",
     "updated_at": "2026-12-24 05:44 UTC",
     "script_version": 1
   }
