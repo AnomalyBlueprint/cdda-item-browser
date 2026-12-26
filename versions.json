@@ -8,43 +8,43 @@
     "script_version": 1
   },
   {
-    "id": "cdda-experimental-2026-12-24-2321",
-    "name": "Cataclysm-DDA experimental build 2026-12-24-2321",
-    "path": "versions/cdda-experimental-2026-12-24-2321/",
-    "build_time": "2026-12-24 23:21 UTC",
-    "updated_at": "2026-12-25 05:33 UTC",
+    "id": "cdda-experimental-2026-12-26-0232",
+    "name": "Cataclysm-DDA experimental build 2026-12-26-0232",
+    "path": "versions/cdda-experimental-2026-12-26-0232/",
+    "build_time": "2026-12-26 02:32 UTC",
+    "updated_at": "2026-12-26 05:28 UTC",
     "script_version": 1
   },
   {
-    "id": "cdda-experimental-2026-12-24-1838",
-    "name": "Cataclysm-DDA experimental build 2026-12-24-1838",
-    "path": "versions/cdda-experimental-2026-12-24-1838/",
-    "build_time": "2026-12-24 18:38 UTC",
-    "updated_at": "2026-12-25 05:33 UTC",
+    "id": "cdda-experimental-2026-12-26-0126",
+    "name": "Cataclysm-DDA experimental build 2026-12-26-0126",
+    "path": "versions/cdda-experimental-2026-12-26-0126/",
+    "build_time": "2026-12-26 01:26 UTC",
+    "updated_at": "2026-12-26 05:28 UTC",
     "script_version": 1
   },
   {
-    "id": "cdda-experimental-2026-12-24-0512",
-    "name": "Cataclysm-DDA experimental build 2026-12-24-0512",
-    "path": "versions/cdda-experimental-2026-12-24-0512/",
-    "build_time": "2026-12-24 05:13 UTC",
-    "updated_at": "2026-12-25 05:33 UTC",
+    "id": "cdda-experimental-2026-12-25-2119",
+    "name": "Cataclysm-DDA experimental build 2026-12-25-2119",
+    "path": "versions/cdda-experimental-2026-12-25-2119/",
+    "build_time": "2026-12-25 21:19 UTC",
+    "updated_at": "2026-12-26 05:29 UTC",
     "script_version": 1
   },
   {
-    "id": "cdda-experimental-2026-12-24-0411",
-    "name": "Cataclysm-DDA experimental build 2026-12-24-0411",
-    "path": "versions/cdda-experimental-2026-12-24-0411/",
-    "build_time": "2026-12-24 04:11 UTC",
-    "updated_at": "2026-12-24 05:44 UTC",
+    "id": "cdda-experimental-2026-12-25-1843",
+    "name": "Cataclysm-DDA experimental build 2026-12-25-1843",
+    "path": "versions/cdda-experimental-2026-12-25-1843/",
+    "build_time": "2026-12-25 18:43 UTC",
+    "updated_at": "2026-12-26 05:29 UTC",
     "script_version": 1
   },
   {
-    "id": "cdda-experimental-2026-12-23-1701",
-    "name": "Cataclysm-DDA experimental build 2026-12-23-1701",
-    "path": "versions/cdda-experimental-2026-12-23-1701/",
-    "build_time": "2026-12-23 17:01 UTC",
-    "updated_at": "2026-12-24 05:44 UTC",
+    "id": "cdda-experimental-2026-12-25-1726",
+    "name": "Cataclysm-DDA experimental build 2026-12-25-1726",
+    "path": "versions/cdda-experimental-2026-12-25-1726/",
+    "build_time": "2026-12-25 17:26 UTC",
+    "updated_at": "2026-12-26 05:29 UTC",
     "script_version": 1
   }
 ]
